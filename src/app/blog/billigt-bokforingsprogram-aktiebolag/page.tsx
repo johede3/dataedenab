@@ -7,7 +7,7 @@ const faq = [
   {
     question: "Vad är det billigaste sättet att sköta bokföringen i ett aktiebolag?",
     answer:
-      "Att göra den löpande bokföringen själv i ett program där fakturering, lön och moms ingår i priset, och köpa årsredovisningen som en separat tjänst. I vårt räkneexempel landar det på cirka 2 600 kr per år exklusive moms med Saldy plus Årsredovisning Online. En redovisningsbyrå som gör samma sak kostar typiskt 10 000–30 000 kr per år.",
+      "Att göra bokföringen själv i ett program där fakturering, lön, moms och årsredovisning ingår i priset. I vårt räkneexempel landar det på 1 788 kr per år exklusive moms med Saldy till ordinarie pris (149 kr/mån), med bokslut och K2-årsredovisning inräknade. En redovisningsbyrå som gör samma sak kostar typiskt 10 000–30 000 kr per år.",
   },
   {
     question: "Vilka dolda kostnader ska jag se upp med i bokföringsprogram?",
@@ -62,6 +62,7 @@ export default function CheapBookkeepingSoftwareBlogPage() {
               logo: { "@type": "ImageObject", url: "https://dataeden.se/logo.png" },
             },
             datePublished: "2026-08-30",
+            dateModified: "2026-11-26",
           }),
         }}
       />
@@ -89,8 +90,8 @@ export default function CheapBookkeepingSoftwareBlogPage() {
                 Billigt bokföringsprogram för aktiebolag – <span className="text-primary">vad räcker egentligen?</span>
               </h1>
               <p className="mx-auto max-w-2xl text-xl text-gray-700 dark:text-gray-300">
-                Grundpriset är sällan problemet. Det är tilläggen som avgör om ditt bokföringsprogram kostar 800 eller
-                8 000 kr om året.
+                Grundpriset är sällan problemet. Det är tilläggen som avgör om ditt bokföringsprogram kostar under
+                2 000 eller närmare 7 000 kr om året.
               </p>
             </header>
 
@@ -111,7 +112,7 @@ export default function CheapBookkeepingSoftwareBlogPage() {
                   <p>
                     Låter självklart, men flera program säljer faktureringen separat. Bokios Basic-plan tar 89 kr/mån
                     extra för fakturering, Spiris Starta tar 19 kr per skickad faktura och Fortnox minsta paket Mini
-                    innehåller ingen fakturering alls. Kontrollera att fakturering ingår i det pris du jämför.
+                    tar 4,90 kr per faktura via Fakturaservice. Kontrollera att fakturering ingår i det pris du jämför.
                   </p>
                 </div>
                 <div className="border-l-4 border-primary/30 py-1 pl-6">
@@ -135,31 +136,35 @@ export default function CheapBookkeepingSoftwareBlogPage() {
                   <p>
                     Varje AB måste lämna in en årsredovisning – det är inte valfritt. Fristående tjänster som
                     Årsredovisning Online kostar 1 795 kr/år för K2 med digital inlämning och INK2, Spiris eget tillägg
-                    kostar 1 896 kr/år. Den posten ska alltid in i din kalkyl, oavsett program.
+                    kostar 1 896 kr/år. Ingår årsredovisningen inte i programmet ska den posten in i din kalkyl.
                   </p>
                 </div>
               </div>
 
-              <h2 className="mb-4 pt-8 text-3xl font-bold text-gray-900 dark:text-white">Räkneexemplet: 828 kr mot 5 000 kr</h2>
+              <h2 className="mb-4 pt-8 text-3xl font-bold text-gray-900 dark:text-white">
+                Räkneexemplet: 1 788 kr mot 5 200–6 600 kr
+              </h2>
               <p>
-                När vi räknade på ett litet enpersons-AB med allt ovan inräknat (priser kontrollerade 30 augusti 2026,
-                exklusive moms) blev spannet stort: den löpande delen kostar 828 kr per år med{" "}
-                <a href="https://www.saldy.se/priser" className="text-primary hover:underline">Saldy</a> (69 kr/mån där
-                fakturering, lön, AGI och moms ingår, utan bindningstid) och cirka 4 300–5 000 kr per år med Bokio
-                Premium, Spiris Driva eller Fortnox Liten när lönebeskeden räknas in. Årsredovisningen tillkommer med
-                knappt 1 800 kr oavsett väg.
+                När vi räknade på ett litet enpersons-AB med allt ovan inräknat blev spannet stort. Med{" "}
+                <a href="https://www.saldy.se/priser" className="text-primary hover:underline">Saldy</a> kostar hela året
+                1 788 kr: 149 kr/mån där fakturering, lön, AGI, moms, bokslut och K2-årsredovisning ingår, utan
+                bindningstid. Bolag som läggs upp före 1 februari 2027 betalar 99 kr/mån de första tolv betalda
+                månaderna, alltså 1 188 kr första året. Med Fortnox Mini, Bokio Premium eller Spiris Driva landar samma
+                år på 5 237–6 571 kr när lönebeskeden och en fristående årsredovisning räknas in. Alla belopp är
+                exklusive moms och utan kampanjrabatter.
               </p>
 
               <div className="rounded-2xl border-l-4 border-primary bg-primary/5 p-6">
                 <p className="text-base">
                   <strong className="text-gray-900 dark:text-white">Transparens:</strong> Saldy byggs av Dataedens
                   grundare. Siffrorna ovan är hämtade från respektive leverantörs officiella prissida så att du kan
-                  kontrollera dem själv – och för vissa bolag är ett dyrare program rätt val, vilket vi skriver öppet i
-                  vår{" "}
+                  kontrollera dem själv: årskostnaderna i räkneexemplet kontrollerades 9 november 2026 och
+                  tilläggspriserna i de fyra punkterna 30 augusti 2026. För vissa bolag är ett dyrare program rätt val,
+                  vilket vi skriver öppet i vår{" "}
                   <Link href="/blog/basta-bokforingsprogram-smaforetag" className="text-primary hover:underline">
                     jämförelse av bokföringsprogram för småföretag
                   </Link>
-                  .
+                  , där hela uträkningen står.
                 </p>
               </div>
 

@@ -63,6 +63,7 @@ export default function DiyBookkeepingBlogPage() {
               logo: { "@type": "ImageObject", url: "https://dataeden.se/logo.png" },
             },
             datePublished: "2026-08-30",
+            dateModified: "2026-11-26",
           }),
         }}
       />
@@ -156,16 +157,17 @@ export default function DiyBookkeepingBlogPage() {
                   bästa bokföringsprogram för småföretag 2026
                 </Link>{" "}
                 – för ett litet AB som sköter allt själv är{" "}
-                <a href="https://www.saldy.se" className="text-primary hover:underline">Saldy</a> (69 kr/mån, byggt av
-                Dataedens grundare – full transparens) det billigaste alternativet vi hittat där hela månadsrutinen ovan
+                <a href="https://www.saldy.se" className="text-primary hover:underline">Saldy</a> (149 kr/mån, 99 kr/mån
+                första året för bolag som läggs upp före 1 februari 2027; byggt av Dataedens grundare – full
+                transparens) det alternativ som har lägst årskostnad i vår jämförelse, och hela månadsrutinen ovan
                 ingår i priset.
               </p>
 
               <h2 className="mb-4 pt-8 text-3xl font-bold text-gray-900 dark:text-white">Där går gränsen</h2>
               <p>
-                Gör inte allt själv av princip. Bokslut och årsredovisning är den klassiska punktinsatsen att köpa – en
-                fristående tjänst kostar runt 1 800 kr per år, en konsult något mer, och båda är billiga försäkringar mot
-                fel som är dyra att rätta. Och har bolaget lager, kassaregister, flera anställda med kollektivavtal
+                Gör inte allt själv av princip. Bokslut och årsredovisning är den klassiska punktinsatsen att ta hjälp
+                med. Ingår de inte i ditt program kostar en fristående tjänst runt 1 800 kr per år, en konsult något
+                mer, och båda är billiga försäkringar mot fel som är dyra att rätta. Och har bolaget lager, kassaregister, flera anställda med kollektivavtal
                 eller udda momssituationer är löpande professionell hjälp värd varenda krona. En bra tumregel: sköt det
                 repetitiva själv, köp expertisen för det ovanliga.
               </p>
