@@ -80,16 +80,29 @@ export function gamesPage(english: boolean, detail: boolean) {
   const policy = `<section id="privacy"><h2>${t(
     "Integritetspolicy",
     "Privacy policy",
-  )}</h2><p class="date">Paws &amp; Go · Dataeden AB · ${t("24 december 2026", "24 December 2026")}</p>
+  )}</h2><p class="date">Paws &amp; Go · Dataeden AB · ${t("25 december 2026", "25 December 2026")}</p>
   <h3>${t("På din enhet", "On your device")}</h3>
   <p>${t(
     "Spelet kräver inget konto. Dina framsteg, hundnamn, val, inställningar och spelstatistik sparas på din enhet så att du kan fortsätta spela. Dataeden AB samlar inte in dessa uppgifter och delar eller säljer dem inte. Du kan ändra namn i hundhemmet. Raderar du appen tas den lokala sparfilen bort. Eventuella säkerhetskopior hanteras i dina Apple-inställningar.",
     "No account is required. Progress, dog names, selections, settings and play statistics stay on your device so you can continue playing. Dataeden AB does not collect, share or sell these records. You can edit names in the Kennel. Deleting the app removes the local save. Manage any device backups in your Apple settings.",
   )}</p>
-  <h3>${t("Köp och visningar", "Purchases and previews")}</h3>
+  <h3>${t("Annonser och dina val", "Ads and your choices")}</h3>
   <p>${t(
-    "Spelet använder varken annonsspårning, externa annonsnätverk eller analysverktyg. En frivillig visning kan visa innehåll från spelets egen butik. Apple hanterar eventuella betalningar och återställningar. Spelet läser köpstatus via StoreKit för att låsa upp innehåll. Vi får inte dina kortuppgifter.",
-    "The game has no ad tracking, third-party ad networks or analytics tools. An optional preview may feature items from the game’s own shop. Apple handles any payments and restorations. The game checks purchase status with StoreKit to unlock content. We do not receive your card details.",
+    "Från och med bygge 5 kan Paws &amp; Go visa annonser från Google AdMob mellan banor och erbjuda en frivillig video för en extra återspolning eller en provrunda. Tidigare byggen använder bara egna förhandsvisningar. Reklamfritt och Stjärnklubben tar bort alla annonser. Alla banor går att spela utan köp.",
+    "Starting with build 5, Paws &amp; Go can show Google AdMob ads between levels and offer an optional video for an extra rewind or a trial round. Earlier builds only show in-game previews. Remove Ads and Star Club both remove all ads. All levels are playable without a purchase.",
+  )}</p>
+  <p>${t(
+    "Google kan behandla IP-adress och ungefärlig plats, enhetsidentifierare, annonsvisningar och interaktioner, samt prestanda-, krasch- och andra diagnostikuppgifter. Uppgifterna används för att hantera integritetsval, leverera och mäta annonser, upptäcka ogiltig trafik och förbättra tjänsterna. Spelet begär inte personanpassade annonser eller åtkomst till din exakta position. Vi skickar inte hundnamn eller sparade spelresultat till Google.",
+    "Google may process your IP address and approximate location, device identifiers, ad views and interactions, performance information, crash logs and other diagnostics. This helps manage privacy choices, deliver and measure ads, detect invalid traffic and improve services. The game does not request personalized ads or access to precise location. We do not send pet names or saved scores to Google.",
+  )}</p>
+  <p>${t(
+    "Där samtycke efterfrågas kan du godkänna, neka eller ändra dina val. Öppna Inställningar → Annonsval i spelet när alternativet visas. Du kan fortsätta spela även om du nekar. Använd Rapportera en annons i Inställningar för att kontakta oss om en olämplig annons.",
+    "Where consent is requested, you can accept, decline or change your choices. Open Settings → Ad privacy options in the game when available. You can keep playing if you decline. Use Report an ad in Settings to contact us about inappropriate content.",
+  )} <a href="https://policies.google.com/technologies/partner-sites?hl=${t("sv","en")}">${t("Så använder Google uppgifter", "How Google uses data")}</a> · <a href="https://policies.google.com/privacy?hl=${t("sv","en")}">${t("Googles integritetspolicy","Google’s privacy policy")}</a></p>
+  <h3>${t("Köp", "Purchases")}</h3>
+  <p>${t(
+    "Apple hanterar betalningar och återställningar. Spelet läser köpstatus via StoreKit för att låsa upp innehåll och stänga av annonser. Vi får inte dina kortuppgifter.",
+    "Apple handles purchases and restores. The game checks purchase status with StoreKit to unlock content and disable ads. We do not receive your card details.",
   )} <a href="https://www.apple.com/${t("se/", "")}legal/privacy/">${t(
     "Apples integritetspolicy",
     "Apple’s privacy policy",
