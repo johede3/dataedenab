@@ -36,7 +36,7 @@ export function lowTideHero(english: boolean, detail: boolean) {
   const heading = detail ? "h1" : "h2";
   return `<div class="hero tide"><div class="intro">
   <span class="tag">iPhone · ${t("Båtpussel", "Boat puzzle")}</span>
-  <${heading}>Low Tide</${heading}>
+  <${heading}>Boat Jam: Escape the Bay</${heading}>
   <p>${t(
     "Ett drag kan öppna vägen för halva hamnen. Vilken båt skickar du ut först?",
     "One move can free half the harbor. Which boat will you send out first?",
@@ -65,16 +65,16 @@ export function lowTideDetails(english: boolean) {
   <p>${t(
     "Beskriv vad som hände. Om du vill rapportera en annons hjälper det att ange annonsörens namn och ungefärlig tid. Ta bort privata uppgifter från skärmbilder.",
     "Tell us what happened. When reporting an ad, include the advertiser and approximate time if possible. Remove personal details from screenshots.",
-  )}</p><a href="mailto:johannes@dataeden.se?subject=Low%20Tide">johannes@dataeden.se</a></div></section>
+  )}</p><a href="mailto:johannes@dataeden.se?subject=Boat%20Jam">johannes@dataeden.se</a></div></section>
   <section id="privacy"><h2>${t("Integritetspolicy", "Privacy policy")}</h2>
-  <p class="date">Low Tide · Dataeden AB · ${t("25 december 2026", "25 December 2026")} · <a hreflang="${t("en","sv")}" href="${lowTidePath}${t("/en","")}#privacy">${t("English","Svenska")}</a></p>
+  <p class="date">Boat Jam: Escape the Bay · Dataeden AB · ${t("25 december 2026", "25 December 2026")} · <a hreflang="${t("en","sv")}" href="${lowTidePath}${t("/en","")}#privacy">${t("English","Svenska")}</a></p>
   ${t(
-    "<h3>Spelet och din enhet</h3><p>Dataeden AB ansvarar för Low Tide. Du kan spela utan konto. Dina banor, drag, ångringar, inställningar och tidpunkten för senaste annons sparas lokalt för att du ska kunna fortsätta spela och slippa täta reklamavbrott. Spelresultat skickas inte till Dataeden eller Google. Om du raderar appen försvinner den lokala sparningen. Apple kan hantera säkerhetskopior enligt dina inställningar.</p>",
-    "<h3>Your device</h3><p>Dataeden AB is responsible for Low Tide. You can play without an account. Progress, moves, undo credits, preferences and the time of the last ad are saved locally so you can resume play and avoid frequent ad breaks. Game results are not sent to Dataeden or Google. Deleting the app removes the local save. Apple may manage device backups according to your settings.</p>",
+    "<h3>Spelet och din enhet</h3><p>Dataeden AB ansvarar för Boat Jam: Escape the Bay. Du kan spela utan konto. Dina banor, drag, ångringar, inställningar och tidpunkten för senaste annons sparas lokalt för att du ska kunna fortsätta spela och slippa täta reklamavbrott. Spelresultat skickas inte till Dataeden eller Google. Om du raderar appen försvinner den lokala sparningen. Apple kan hantera säkerhetskopior enligt dina inställningar.</p>",
+    "<h3>Your device</h3><p>Dataeden AB is responsible for Boat Jam: Escape the Bay. You can play without an account. Progress, moves, undo credits, preferences and the time of the last ad are saved locally so you can resume play and avoid frequent ad breaks. Game results are not sent to Dataeden or Google. Deleting the app removes the local save. Apple may manage device backups according to your settings.</p>",
   )}
   ${t(
     "<h3>Annonser och samtycke</h3><p>Vi använder Google AdMob för annonser och Google User Messaging Platform för annonsval. Spelet begär icke-personanpassade annonser. Google och dess annonspartner kan behandla IP-adress, ungefärlig plats, enhetsidentifierare, annonsvisningar, interaktioner, prestanda, kraschloggar och annan diagnostik. Ändamålen är att visa och mäta annonser, hantera integritetsval, förbättra tjänsterna och motverka ogiltig trafik. Vi begär inte din exakta position.</p>",
-    "<h3>Ads and consent</h3><p>We use Google AdMob for ads and Google User Messaging Platform for privacy choices. Low Tide requests non-personalized ads. Google and its partners may process IP addresses, approximate location, device identifiers, ad impressions, interactions, performance information, crash logs and other diagnostics to deliver and measure ads, manage choices, improve services and prevent invalid traffic. We do not request precise location.</p>",
+    "<h3>Ads and consent</h3><p>We use Google AdMob for ads and Google User Messaging Platform for privacy choices. Boat Jam: Escape the Bay requests non-personalized ads. Google and its partners may process IP addresses, approximate location, device identifiers, ad impressions, interactions, performance information, crash logs and other diagnostics to deliver and measure ads, manage choices, improve services and prevent invalid traffic. We do not request precise location.</p>",
   )}
   ${t(
     "<h3>Dina val</h3><p>När samtycke efterfrågas kan du godkänna, neka eller ändra dina val. Öppna menyn och välj Annonsintegritet när alternativet visas. Du kan fortsätta spela om du nekar. Det är frivilligt att se en annons för en extra ångring. Du kan alltid börja om gratis. Köpet Reklamfritt tar bort annonserna.</p>",
@@ -97,5 +97,5 @@ export function lowTideDetails(english: boolean) {
     "<h3>Your rights</h3><p>You can withdraw consent at any time. Contact Dataeden AB to request access, correction, erasure, restriction or portability, or to object to processing. Applicable rights depend on the processing involved. You may complain to the Swedish Authority for Privacy Protection (IMY).</p>",
   )}
   <p><a href="https://policies.google.com/technologies/partner-sites?hl=${t("sv","en")}">Google AdMob</a> · <a href="https://policies.google.com/privacy?hl=${t("sv","en")}">Google</a> · <a href="https://www.apple.com/legal/privacy/">Apple</a> · <a href="https://www.imy.se/">IMY</a></p>
-  <p>${t("Kontakta Dataeden AB", "Contact Dataeden AB")} · <a href="mailto:johannes@dataeden.se?subject=Low%20Tide">johannes@dataeden.se</a></p></section>`;
+  <p>${t("Kontakta Dataeden AB", "Contact Dataeden AB")} · <a href="mailto:johannes@dataeden.se?subject=Boat%20Jam">johannes@dataeden.se</a></p></section>`;
 }
