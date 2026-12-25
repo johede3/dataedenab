@@ -1,3 +1,5 @@
+import { lowTideDetails, lowTideHero, lowTidePath } from "./_lowTide";
+
 // Standalone HTML keeps the game help pages independent of the agency analytics layout.
 const game = "/spel/paws-and-go";
 const style = `
@@ -21,14 +23,28 @@ p{margin:.65em 0 1.1em}details p{margin-top:0}.contact{background:#cdf6e8;paddin
 @media(max-width:380px){.intro{padding:20px}body{font-size:16px}.contact{padding:19px}}
 `;
 
-export function gamesPage(english: boolean, detail: boolean) {
+const tideStyle = `
+.hero + .tide{margin-top:32px}.tide h2{font-size:clamp(38px,5.1vw,65px)}
+.water{min-height:290px;position:relative}.water svg{position:absolute;inset:0}
+@media(max-width:850px){.water{grid-row:1;aspect-ratio:1.75;min-height:0}}
+@media(max-width:420px){.tide .links{flex-wrap:wrap}}
+`;
+
+export function gamesPage(english: boolean, detail: boolean | "low-tide") {
   const t = (sv: string, en: string) => (english ? en : sv);
-  const path = detail ? game : "/spel";
+  const tide = detail === "low-tide";
+  const path = tide ? lowTidePath : detail ? game : "/spel";
   const local = english ? "/en" : "";
-  const title = detail
+  const title = tide
+    ? t("Low Tide – Spelhjälp och integritet", "Low Tide – Game help and privacy")
+    : detail
     ? t("Paws & Go – Support och integritet", "Paws & Go – Support and privacy")
     : t("Spel från Dataeden", "Games by Dataeden");
-  const description = t(
+  const description = tide
+    ? t("Spelhjälp, support och integritetspolicy för båtpusslet Low Tide.", "Game help, support and privacy for the Low Tide boat puzzle.")
+    : !detail
+    ? t("Spelhjälp och integritet för Paws &amp; Go och Low Tide.", "Game help and privacy for Paws &amp; Go and Low Tide.")
+    : t(
     "Frys tiden och hjälp Bosse över gatan. Hitta speltips, support och integritetspolicy för Paws & Go.",
     "Freeze time and help Bosse cross the street. Find tips, support and the privacy policy for Paws & Go.",
   );
@@ -116,21 +132,7 @@ export function gamesPage(english: boolean, detail: boolean) {
     "Kontakta Dataeden AB för frågor, tillgång, rättelse eller radering av uppgifter du skickat till supporten.",
     "Contact Dataeden AB about privacy or to access, correct or delete information sent to support.",
   )} <a href="mailto:johannes@dataeden.se">johannes@dataeden.se</a></p></section>`;
-  const html = `<!doctype html><html lang="${t(
-    "sv",
-    "en",
-  )}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>${title} | Dataeden AB</title><meta name="description" content="${description}">
-  <link rel="canonical" href="https://dataeden.se${path}${local}"><link rel="alternate" hreflang="sv" href="https://dataeden.se${path}"><link rel="alternate" hreflang="en" href="https://dataeden.se${path}/en">
-  <meta property="og:image" content="https://dataeden.se/spel/bosse.jpg"><link rel="icon" href="/spel/paws-icon.jpg"><style>${style}</style></head>
-  <body><nav><a class="brand" href="/spel${local}">Dataeden <span>/ ${t(
-    "Spel",
-    "Games",
-  )}</span></a><a class="lang" href="${path}${t("/en", "")}" hreflang="${t("en", "sv")}">${t(
-    "English",
-    "Svenska",
-  )}</a></nav>
-  <main><div class="hero"><div class="intro"><span class="tag">iPhone · ${t(
+  const pawsHero = `<div class="hero"><div class="intro"><span class="tag">iPhone · ${t(
     "Trafikpussel",
     "Traffic puzzles",
   )}</span><h1>Paws &amp; Go</h1>
@@ -144,10 +146,22 @@ export function gamesPage(english: boolean, detail: boolean) {
   <img src="/spel/bosse.jpg" width="1320" height="743" alt="${t(
     "Bosse springer över vägen medan bilen står fryst.",
     "Bosse crossing the road while a car is frozen in time.",
-  )}"></div>
-  ${
-    detail ? support + policy : ""
-  }</main><footer><span>© 2026 Dataeden AB</span><a href="mailto:johannes@dataeden.se">johannes@dataeden.se</a></footer></body></html>`;
+  )}"></div>`;
+  const html = `<!doctype html><html lang="${t(
+    "sv",
+    "en",
+  )}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>${title} | Dataeden AB</title><meta name="description" content="${description}">
+  <link rel="canonical" href="https://dataeden.se${path}${local}"><link rel="alternate" hreflang="sv" href="https://dataeden.se${path}"><link rel="alternate" hreflang="en" href="https://dataeden.se${path}/en">
+  ${tide ? "" : '<meta property="og:image" content="https://dataeden.se/spel/bosse.jpg"><link rel="icon" href="/spel/paws-icon.jpg">'}<style>${style}${detail === true ? "" : tideStyle}</style></head>
+  <body><nav><a class="brand" href="/spel${local}">Dataeden <span>/ ${t(
+    "Spel",
+    "Games",
+  )}</span></a><a class="lang" href="${path}${t("/en", "")}" hreflang="${t("en", "sv")}">${t(
+    "English",
+    "Svenska",
+  )}</a></nav>
+  <main>${tide ? lowTideHero(english, true) + lowTideDetails(english) : pawsHero + (detail ? support + policy : lowTideHero(english, false))}</main><footer><span>© 2026 Dataeden AB</span><a href="mailto:johannes@dataeden.se">johannes@dataeden.se</a></footer></body></html>`;
   return new Response(html, {
     headers: {
       "Content-Type": "text/html; charset=utf-8",
