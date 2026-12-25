@@ -36,14 +36,14 @@ export function gamesPage(english: boolean, detail: boolean | "low-tide") {
   const path = tide ? lowTidePath : detail ? game : "/spel";
   const local = english ? "/en" : "";
   const title = tide
-    ? t("Low Tide – Spelhjälp och integritet", "Low Tide – Game help and privacy")
+    ? t("Boat Jam: Escape the Bay – Spelhjälp och integritet", "Boat Jam: Escape the Bay – Game help and privacy")
     : detail
     ? t("Paws & Go – Support och integritet", "Paws & Go – Support and privacy")
     : t("Spel från Dataeden", "Games by Dataeden");
   const description = tide
-    ? t("Spelhjälp, support och integritetspolicy för båtpusslet Low Tide.", "Game help, support and privacy for the Low Tide boat puzzle.")
+    ? t("Spelhjälp, support och integritetspolicy för båtpusslet Boat Jam: Escape the Bay.", "Game help, support and privacy for the Boat Jam: Escape the Bay boat puzzle.")
     : !detail
-    ? t("Spelhjälp och integritet för Paws &amp; Go och Low Tide.", "Game help and privacy for Paws &amp; Go and Low Tide.")
+    ? t("Spelhjälp och integritet för Paws &amp; Go och Boat Jam: Escape the Bay.", "Game help and privacy for Paws &amp; Go and Boat Jam: Escape the Bay.")
     : t(
     "Frys tiden och hjälp Bosse över gatan. Hitta speltips, support och integritetspolicy för Paws & Go.",
     "Freeze time and help Bosse cross the street. Find tips, support and the privacy policy for Paws & Go.",
